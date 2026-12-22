@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-22
+
 ### Added
 
 - Convert local protobuf files with `-f` or `--file`.
@@ -92,4 +94,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial Commit
 
-[Unreleased]: https://github.com/BlinkTagInc/node-gtfs-realtime/compare/0.4.3...main
+[Unreleased]: https://github.com/BlinkTagInc/node-gtfs-realtime/compare/1.0.0...main
+[1.0.0]: https://github.com/BlinkTagInc/node-gtfs-realtime/compare/0.4.3...1.0.0

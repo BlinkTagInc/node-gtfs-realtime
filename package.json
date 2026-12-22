@@ -1,6 +1,6 @@
 {
   "name": "gtfs-realtime",
-  "version": "0.4.3",
+  "version": "1.0.0",
   "description": "Convert a GTFS-Realtime protobuf feed to JSON from a URL or local file.",
   "keywords": [
     "transit",

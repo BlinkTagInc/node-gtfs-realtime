@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: 'If you use node-GTFS-Realtime in research, please cite it using the metadata below.'
+title: 'node-GTFS-Realtime'
+type: software
+authors:
+  - family-names: 'Nee'
+    given-names: 'Brendan'
+    affiliation: 'BlinkTag Inc'
+repository-code: 'https://github.com/BlinkTagInc/node-gtfs-realtime'
+url: 'https://www.npmjs.com/package/gtfs-realtime'
+license: 'MIT'

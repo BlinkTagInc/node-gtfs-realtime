@@ -1,0 +1,34 @@
+{
+  "header": {
+    "gtfsRealtimeVersion": "1.0",
+    "incrementality": "FULL_DATASET",
+    "timestamp": "1653701655"
+  },
+  "entity": [
+    {
+      "id": "1001663",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "1001663",
+          "scheduleRelationship": "SCHEDULED"
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 13,
+            "arrival": {
+              "delay": 25,
+              "time": "1653701754",
+              "uncertainty": 30
+            },
+            "departure": {
+              "delay": 25,
+              "time": "1653701775",
+              "uncertainty": 30
+            },
+            "stopId": "SANL"
+          }
+        ]
+      }
+    }
+  ]
+}

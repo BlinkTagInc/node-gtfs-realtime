@@ -1,8 +1,5 @@
-# dependencies
 node_modules
-
-.git
-.DS_Store
-
-# build files
 /dist
+.DS_Store
+/*.tgz
+/gtfs-realtime-*.json
